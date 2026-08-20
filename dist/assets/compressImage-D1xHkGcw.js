@@ -1,0 +1,6 @@
+import{f as x}from"./index-GNeoKN-6.js";/**
+ * @license lucide-react v0.462.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const p=x("Image",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",ry:"2",key:"1m3agn"}],["circle",{cx:"9",cy:"9",r:"2",key:"af1f0g"}],["path",{d:"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21",key:"1xmnt7"}]]),l=t=>new Promise((r,o)=>{const a=new FileReader;a.onload=()=>r(a.result),a.onerror=o,a.readAsDataURL(t)});async function y(t,r=1280,o=.68){var a;if(!t.type.startsWith("image/"))return t;try{const e=await createImageBitmap(t),{width:s,height:m}=e,i=Math.min(1,r/Math.max(s,m)),h=Math.max(1,Math.round(s*i)),g=Math.max(1,Math.round(m*i)),n=document.createElement("canvas");n.width=h,n.height=g;const d=n.getContext("2d");if(!d)throw new Error("no 2d context");d.drawImage(e,0,0,h,g),(a=e.close)==null||a.call(e);const c=await new Promise(w=>n.toBlob(u=>w(u),"image/jpeg",o));if(!c)throw new Error("toBlob failed");return c.size<t.size?c:t}catch(e){return console.warn("compressImage fallback:",e),t}}async function f(t,r=1280,o=.68){return l(await y(t,r,o))}export{p as I,f as c};

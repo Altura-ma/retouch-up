@@ -1,0 +1,10 @@
+Options -MultiViews
+RewriteEngine On
+
+# Servir les fichiers et dossiers existants normalement.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# React Router : renvoyer toutes les autres routes vers l'application.
+RewriteRule ^ index.html [L]
