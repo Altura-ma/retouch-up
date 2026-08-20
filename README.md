@@ -17,6 +17,15 @@ que `/admin/chantiers` ou `/artisan/home`.
 - `extracted/public-build/` : sélection des principaux modules récupérés pour
   l'analyse et la reconstruction.
 
+## Intégration Matériel
+
+Le module « Matériel » s'appuie sur cette feuille Google Sheets :
+[Listing matériel Retouch'App](https://docs.google.com/spreadsheets/d/14ox0Rq3hOYWAQq_gsSx9URWtZVH3_4qD1dytgbGv6RQ/edit).
+
+Conserver ce lien lors de la reconstruction. L'accès à la feuille dépend des
+autorisations Google du compte connecté ; aucune donnée de la feuille ni aucun
+identifiant Google n'est stocké dans ce dépôt.
+
 ## Important
 
 Il s'agit du JavaScript compilé/minifié livré publiquement par l'application,
